@@ -36,3 +36,8 @@ Give references to harder material but help readers skip around it.
 Search for "NOTE" and "TODO".
 
 Spell check and (if possible) grammar check.
+
+## References
+
+The manual https://manual.quantecon.org/
+
