@@ -20,7 +20,7 @@ Make sure the logical flow is good
 If you have a choice between two reasonable options, always pick the simplest one.
 
 - don't capitalize unless you need to
-- use $P$ instead of $\mathcal P$ when possible
+- use $P$ instead of $\mathcal P$ when you have the option to choose freely
 
 
 ## Make it pretty
