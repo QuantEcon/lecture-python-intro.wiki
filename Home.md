@@ -17,6 +17,12 @@ Make sure the logical flow is good
 - no jumps
 - choose carefully what you pay attention to --- minimize distractions.
 
+If you have a choice between two reasonable options, always pick the simplest one.
+
+- don't capitalize unless you need to
+- use $P$ instead of $\mathcal P$ when possible
+
+
 ## Make it pretty
 
 Good lectures look good and use colors and layout to emphasize ideas.
